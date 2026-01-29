@@ -1,0 +1,65 @@
+{
+  "document_type": "STATEMENT FOR CUSTOMER - Inward Remittance",
+  "bank_info": {
+    "bank_name": "IBK Bank Myanmar",
+    "branch_name": "Head Office Branch",
+    "telephone": "017532923",
+    "fax": "017532930",
+    "swift": "IBKOMMMYXXX",
+    "address": "IBK MYANMAR COMPANY LIMITED, Unit 3~8, Yoma Yeik Thar Building, 5/D, Corner of Pyay Road and Kamayut Township, Yangon, Myanmar"
+  },
+  "recipient_info": {
+    "company_name": "COMPANY NAME",
+    "company_address": "COMPANY ADDRESS"
+  },
+  "base_information": {
+    "date": "DD-MM-YYYY",
+    "our_ref_no": "0000IR000000000",
+    "their_ref_no": "000000OR0000000",
+    "remittance_amount": "0,0000.00",
+    "currency": "USD",
+    "ordering_customer": {
+      "name": "ORDERING CUSTOMER NAME",
+      "address": "ORDERING CUSTOMER ADDRESS"
+    },
+    "sending_bank": "SWIFT-CODE BANK-NAME",
+    "charges": "SHARE",
+    "country": "COUNTRY NAME"
+  },
+  "settle_information": [
+    {
+      "amount_type": "Current Account(Resident) 123456789012345",
+      "cr_dr": "CR",
+      "currency": "USD",
+      "amount": "0,000.00",
+      "remark": null
+    },
+    {
+      "amount_type": null,
+      "cr_dr": null,
+      "currency": "USD @1",
+      "amount": "0,000.00",
+      "remark": null
+    }
+  ],
+  "commission_information": [
+    {
+      "commission_type": "Inward Remittance Commission",
+      "cr_dr": "CR",
+      "currency": "USD",
+      "amount": "00.00",
+      "remark": "Fixed Amount = 00"
+    },
+    {
+      "commission_type": "Cable Charge",
+      "cr_dr": "CR",
+      "currency": "USD",
+      "amount": "00.00",
+      "remark": "Fixed Amount = 00"
+    }
+  ],
+  "footer": {
+    "payment_confirmation": "We duly paid the net amount mentioned herewith to you.",
+    "system_notice": "This is computer auto generated. Authorized Signature is not required."
+  }
+}

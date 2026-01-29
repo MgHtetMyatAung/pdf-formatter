@@ -1,0 +1,5 @@
+{
+  "name": "PDF Intellect: PDF to JSON Formatter",
+  "description": "A powerful AI-driven tool that extracts structured data from PDF documents and transforms it into clean, formatted JSON using Gemini 3 Flash. Ideal for digitizing invoices, reports, and technical documents.",
+  "requestFramePermissions": []
+}
